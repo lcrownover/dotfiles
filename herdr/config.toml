@@ -1,0 +1,57 @@
+onboarding = false
+
+[keys]
+prefix = "ctrl+a"
+split_vertical = "prefix+\\"
+close_pane = "alt+w"
+focus_pane_left = "ctrl+h"
+focus_pane_right = "ctrl+l"
+focus_pane_up = "ctrl+k"
+focus_pane_down = "ctrl+j"
+
+switch_tab = "prefix+1..9"
+switch_workspace = "prefix+shift+1..9"
+
+[ui]
+tab_bar_position = "bottom"
+status_indicators = "symbols"
+sidebar_start_collapsed = true
+sidebar_collapsed_mode = "hidden"
+
+[theme]
+name = "one-dark"
+auto_switch = false
+
+[ui.sound]
+enabled = false
+
+[ui.toast]
+delivery = "herdr"
+
+[theme.custom]
+# Monokai Pro (from mbadolato/iTerm2-Color-Schemes)
+panel_bg = "#2d2a2e"
+sidebar_bg = "#221f22"
+active_row_bg = "#403e41"
+selection_bg = "#5b595c"
+surface0 = "#403e41"
+surface1 = "#5b595c"
+surface_dim = "#221f22"
+overlay0 = "#727072"
+overlay1 = "#939293"
+text = "#fcfcfa"
+subtext0 = "#c1c0c0"
+accent = "#78dce8"
+mauve = "#ab9df2"
+green = "#a9dc76"
+yellow = "#ffd866"
+red = "#ff6188"
+blue = "#fc9867"   # ANSI 4 in panes; Monokai Pro uses orange here
+teal = "#78dce8"   # ANSI 6 in panes (starship directory)
+peach = "#fc9867"
+
+[[keys.command]]
+key = "prefix+alt+d"
+type = "shell"
+command = "~/.dotfiles/herdr/layouts/dev.sh"
+description = "dev layout: terminal, claude|nvim, lazygit"

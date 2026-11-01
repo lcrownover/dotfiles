@@ -12,7 +12,7 @@ cursor-style-blink = false
 shell-integration-features = no-cursor, sudo
 
 auto-update = check
-auto-update-channel = tip
+# auto-update-channel = tip
 
 ## Keybinds
 

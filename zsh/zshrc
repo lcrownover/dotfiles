@@ -16,13 +16,13 @@ export EDITOR="nvim"
 export VISUAL="zed"
 export COLORTERM="truecolor"
 
-if [ -z $TMUX ]; then
-    if [[ "$TERM" = "xterm-256color" ]]; then
-        :
-    else
-        tmux new-session -A -s main -n ''
-    fi
-fi
+# if [ -z $TMUX ]; then
+#     if [[ "$TERM" = "xterm-256color" ]]; then
+#         :
+#     else
+#         tmux new-session -A -s main -n ''
+#     fi
+# fi
 
 ulimit -n 4096
 

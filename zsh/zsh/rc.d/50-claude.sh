@@ -1,3 +1,4 @@
+alias claude='sbx run claude'
 alias sclaude='cd $(mktemp -d) && set_tmux_window_name scratch-claude && claude'
 
 cclocal() {

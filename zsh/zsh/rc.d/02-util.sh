@@ -93,6 +93,12 @@ excel() {
     fi
 }
 
+word() {
+    if [ "$DOT_OS" = "mac" ]; then
+        open -a Microsoft\ Word "$1"
+    fi
+}
+
 # load keys
 ssh_load_keys() {
     eval "$(ssh-agent -s)"

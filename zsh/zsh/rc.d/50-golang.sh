@@ -19,6 +19,8 @@ gonew() {
         shift
     fi
 
+    goversion="$(go version | awk '{print $3}' | sed 's/go//')"
+
     mkdir -p "$projectdir/bin"
 
     spushd "$projectdir"
@@ -40,7 +42,7 @@ EOF
     test -f "README.md" || printf "# %s\n" "$projectname" >"README.md"
 
     cat <<EOF >"$projectdir/Dockerfile"
-FROM golang:1.26
+FROM golang:$goversion
 
 WORKDIR /usr/src/app
 
@@ -101,13 +103,14 @@ EOF
 
 goupdate() {
     usage() {
-        echo "usage: goupdate <version>"
+        echo "usage: goupdate [<version>]"
         return
     }
     if [[ $# -lt 1 ]]; then
-        echo "not enough arguments"
-        usage
-        return
+        version="$(go list -m -f '{{.Version}}' go@latest)"
+    else
+        version="$1"
+        shift
     fi
 
     case "$(uname)" in
@@ -123,9 +126,6 @@ goupdate() {
         return
         ;;
     esac
-
-    version="$1"
-    shift
 
     tarball="go$version.$platform.tar.gz"
     tarfile="/tmp/$tarball"
