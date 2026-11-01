@@ -4,6 +4,7 @@ onboarding = false
 prefix = "ctrl+a"
 split_vertical = "prefix+\\"
 close_pane = "alt+w"
+zoom = "prefix+m"
 focus_pane_left = "ctrl+h"
 focus_pane_right = "ctrl+l"
 focus_pane_up = "ctrl+k"
