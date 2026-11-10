@@ -16,6 +16,11 @@ export EDITOR="nvim"
 export VISUAL="zed"
 export COLORTERM="truecolor"
 
+if [[ -z "$HERDR_AUTOSTARTED" && "$TERM_PROGRAM" == "ghostty" ]] && command -v herdr >/dev/null 2>&1; then
+  export HERDR_AUTOSTARTED=1
+  exec herdr
+fi
+
 # if [ -z $TMUX ]; then
 #     if [[ "$TERM" = "xterm-256color" ]]; then
 #         :

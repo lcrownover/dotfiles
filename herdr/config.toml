@@ -18,6 +18,7 @@ tab_bar_position = "bottom"
 status_indicators = "symbols"
 sidebar_start_collapsed = true
 sidebar_collapsed_mode = "hidden"
+prompt_new_tab_name = false
 
 [theme]
 name = "one-dark"
