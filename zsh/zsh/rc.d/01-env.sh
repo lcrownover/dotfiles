@@ -22,6 +22,7 @@ esac
 export ONEDRIVEDIR="$HOME/OneDrive - University Of Oregon"
 export DOTFILES="$HOME/.dotfiles"
 export NOTESDIR="$GDRIVEDIR/notes"
+export WORK="$HOME/work"
 
 alias cdgd="cd '$GDRIVEDIR'"
 alias cdod="cd '$ONEDRIVEDIR'"

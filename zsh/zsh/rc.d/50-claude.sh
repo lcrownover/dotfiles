@@ -1,5 +1,5 @@
 alias claude='sbx run claude'
-alias sclaude='cd $(mktemp -d) && herdr tab rename $(echo $HERDR_TAB_ID) scratch-claude && claude'
+alias sclaude="cd $HOME/scratch/claude && claude"
 
 # cclocal() {
 #     ANTHROPIC_BASE_URL=http://localhost:1234 \

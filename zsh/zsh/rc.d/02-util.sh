@@ -26,23 +26,12 @@ append_path() {
 
 dir_jump() {
     search_dirs=(
-        "$HOME/racs"
-        "$HOME/code"
-        "$HOME/aws"
-        "$HOME/azure"
-        "$HOME/puppet"
-        "$HOME/work"
-        "$HOME/work/cloud"
-        "$HOME/work/cloud/aws"
+        "$WORK"
     )
-    max_depth=3
+    max_depth=6
     case "$1" in
     racs*)
-        cd "$HOME/racs/racs-ansible" || return
-        return
-        ;;
-    doc*)
-        cd "$HOME/racs/racs-internal-docs" || return
+        cd "$WORK/racs/racs-ansible" || return
         return
         ;;
     dot*)
@@ -53,9 +42,9 @@ dir_jump() {
         cd "$HOME/Google Drive/My Drive/school" || return
         return
         ;;
-    aws*)
-        search_dirs=("$HOME/work/cloud/aws/uo-cloud-infra/")
-        max_depth=1
+    pup*)
+        cd "$HOME/work/github/uo-puppet/" || return
+        return
         ;;
     esac
     cd "$(fd \

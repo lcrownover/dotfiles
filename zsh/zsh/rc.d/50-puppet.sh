@@ -1,5 +1,5 @@
 # export BOLT=~/.puppetlabs/bolt
-export PUPPET_BASE_DIR="$HOME/puppet/is"
+export PUPPET_BASE_DIR="$WORK/github/uo-puppet/"
 alias pdk='docker run --rm -it -v "$(pwd):/workspace" -w /workspace localhost:3000/pdk/pdk:latest'
 
 # export PATH="$PATH:$HOME/repos/puppet-editor-services/"
