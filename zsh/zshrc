@@ -46,12 +46,14 @@ ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
 [ ! -d $ZINIT_HOME/.git ] && git clone https://github.com/zdharma-continuum/zinit.git "$ZINIT_HOME"
 source "${ZINIT_HOME}/zinit.zsh"
 
+# nocd: zinit otherwise cds into the plugin dir to run atinit/atload, and
+# terminals that name tabs after the cwd (rex) flash the plugin dir name.
 zinit wait lucid for \
- atinit"ZINIT[COMPINIT_OPTS]=-C; zicompinit; zicdreplay" \
+ nocd atinit"ZINIT[COMPINIT_OPTS]=-C; zicompinit; zicdreplay" \
     zdharma-continuum/fast-syntax-highlighting \
  blockf \
     zsh-users/zsh-completions \
- atload"!_zsh_autosuggest_start" \
+ nocd atload"!_zsh_autosuggest_start" \
     zsh-users/zsh-autosuggestions
 
 eval "$(starship init zsh)"
